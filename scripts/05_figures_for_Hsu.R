@@ -1,4 +1,12 @@
 # ==============================================================================
+# Project     : dpsc-wls-validation
+# File        : scripts/05_figures_for_Hsu.R
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
+# ==============================================================================
 # Title:        05_figures_for_Hsu.R - Cell-type and WLS figures; Yoshida et al. 2025 DPSC definition
 # Project:      Gpr177/Wntless (WLS) and Wnt/Hedgehog genes in human DPSCs
 # Author:       Md Tariqul Islam

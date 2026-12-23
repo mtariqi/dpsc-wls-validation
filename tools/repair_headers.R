@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : dpsc-wls-validation
+# File        : tools/repair_headers.R
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 # Repairs header continuation lines that are missing the leading "#".
 args <- commandArgs(trailingOnly = TRUE)
 for (repo in args) {

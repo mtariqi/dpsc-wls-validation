@@ -1,4 +1,12 @@
 # ==============================================================================
+# Project     : dpsc-wls-validation
+# File        : scripts/06_gene_panel_figures.R
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
+# ==============================================================================
 # Title:        06_gene_panel_figures.R - UMAP and violin plots for any gene list
 # Project:      Gpr177/Wntless (WLS) and Wnt/Hedgehog genes in human DPSCs
 # Author:       Md Tariqul Islam

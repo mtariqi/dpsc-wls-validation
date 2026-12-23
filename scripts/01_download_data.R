@@ -1,26 +1,9 @@
 # ==============================================================================
-# Title:        01_download_data.R - Download validation datasets from GEO
-# Project:      Gpr177/Wntless (WLS) and Wnt/Hedgehog genes in human DPSCs
-# Author:       Md Tariqul Islam
-# Affiliation:  Laboratory of Professor Wei Hsu, The ADA Forsyth Institute,
-#               Somerville, MA, USA
-# Last updated: 2026-11-04
-# ------------------------------------------------------------------------------
-# Purpose:      Downloads the processed count matrices of GSE185222, GSE202476
-#               and GSE227731 with GEOquery.
-# Inputs:       None (GEO accession numbers are set in the script).
-# Outputs:      data/raw/<GEO>/ with the supplementary files and FILE_LIST.txt.
-# Usage:        Rscript scripts/01_download_data.R
-# Dependencies: R 4.6; Seurat 5, harmony, scDblFinder, edgeR, GEOquery, ggplot2,
-#               patchwork, dplyr (exact versions in renv.lock)
-# Development:  Written with AI assistance (Claude, Anthropic); reviewed, run and
-#               validated by the author.
-# ------------------------------------------------------------------------------
-# Details:
-# Authotr: Md Tariqul Islam | Northeastern University | Prof. Hsu Lab | ADA Forsyth Inst.
-# Downloads processed count files for the GEO validation datasets.
-# GSE227731 is the processed scRNA-seq record of PRJNA946721 (no alignment needed).
-# Run from the repository root:  Rscript scripts/01_download_data.R
+# Project     : dpsc-wls-validation
+# File        : scripts/01_download_data.R
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
 # ==============================================================================
 
 suppressPackageStartupMessages({
