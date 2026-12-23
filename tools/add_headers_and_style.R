@@ -1,20 +1,9 @@
 # ==============================================================================
-# Title:        add_headers_and_style.R - standard headers and code style
-# Project:      Gpr177/Wntless (WLS) and Wnt/Hedgehog genes in human DPSCs
-# Author:       Md Tariqul Islam
-# Affiliation:  Laboratory of Professor Wei Hsu, The ADA Forsyth Institute,
-#               Somerville, MA, USA
-# Created:      2026-11-04
-# ------------------------------------------------------------------------------
-# Purpose:      Adds a standard header (title, author, affiliation, purpose,
-#               inputs, outputs, usage, dependencies) to every R script in a
-#               repository and re-formats the code to the tidyverse style guide
-#               with the styler package. Code logic is not changed.
-# Usage:        Rscript tools/add_headers_and_style.R <repo_path> [--no-style]
-#               e.g. Rscript tools/add_headers_and_style.R .
-#                    Rscript tools/add_headers_and_style.R ~/dpsc-wls-human-scRNAseq
-# Notes:        Existing top-of-file comments are kept under "Details".
-#               Running the tool twice does not add a second header.
+# Project     : dpsc-wls-validation
+# File        : tools/add_headers_and_style.R
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
 # ==============================================================================
 
 args <- commandArgs(trailingOnly = TRUE)
